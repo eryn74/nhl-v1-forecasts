@@ -1,0 +1,1127 @@
+{
+ "created_at": "2026-12-10T20:36:03Z",
+ "date": "2026-12-10",
+ "games": [
+  {
+   "game_id": 2026020499,
+   "matchup": "EDM @ BUF",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Colton Dach",
+     "p_over": null,
+     "player_id": 8482703,
+     "team": null
+    },
+    {
+     "name": "Connor McDavid",
+     "p_over": null,
+     "player_id": 8478402,
+     "team": null
+    },
+    {
+     "name": "Evan Bouchard",
+     "p_over": null,
+     "player_id": 8480803,
+     "team": null
+    },
+    {
+     "name": "Jack Quinn",
+     "p_over": null,
+     "player_id": 8482097,
+     "team": null
+    },
+    {
+     "name": "Jason Zucker",
+     "p_over": null,
+     "player_id": 8475722,
+     "team": null
+    },
+    {
+     "name": "Jiri Kulich",
+     "p_over": null,
+     "player_id": 8483468,
+     "team": null
+    },
+    {
+     "name": "Josh Doan",
+     "p_over": null,
+     "player_id": 8482659,
+     "team": null
+    },
+    {
+     "name": "Kasperi Kapanen",
+     "p_over": null,
+     "player_id": 8477953,
+     "team": null
+    },
+    {
+     "name": "Leon Draisaitl",
+     "p_over": null,
+     "player_id": 8477934,
+     "team": null
+    },
+    {
+     "name": "Owen Power",
+     "p_over": null,
+     "player_id": 8482671,
+     "team": null
+    },
+    {
+     "name": "Rasmus Dahlin",
+     "p_over": null,
+     "player_id": 8480839,
+     "team": null
+    },
+    {
+     "name": "Ryan Nugent-Hopkins",
+     "p_over": null,
+     "player_id": 8476454,
+     "team": null
+    },
+    {
+     "name": "Tage Thompson",
+     "p_over": null,
+     "player_id": 8479420,
+     "team": null
+    },
+    {
+     "name": "Vasily Podkolzin",
+     "p_over": null,
+     "player_id": 8481617,
+     "team": null
+    },
+    {
+     "name": "Zach Benson",
+     "p_over": null,
+     "player_id": 8484145,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020500,
+   "matchup": "ANA @ MTL",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Alex Killorn",
+     "p_over": null,
+     "player_id": 8473986,
+     "team": null
+    },
+    {
+     "name": "Alexandre Texier",
+     "p_over": null,
+     "player_id": 8480074,
+     "team": null
+    },
+    {
+     "name": "Beckett Sennecke",
+     "p_over": null,
+     "player_id": 8484762,
+     "team": null
+    },
+    {
+     "name": "Cole Caufield",
+     "p_over": null,
+     "player_id": 8481540,
+     "team": null
+    },
+    {
+     "name": "Cutter Gauthier",
+     "p_over": null,
+     "player_id": 8483445,
+     "team": null
+    },
+    {
+     "name": "Dylan Larkin",
+     "p_over": null,
+     "player_id": 8477946,
+     "team": null
+    },
+    {
+     "name": "Jackson LaCombe",
+     "p_over": null,
+     "player_id": 8481605,
+     "team": null
+    },
+    {
+     "name": "Juraj Slafkovsky",
+     "p_over": null,
+     "player_id": 8483515,
+     "team": null
+    },
+    {
+     "name": "Lane Hutson",
+     "p_over": null,
+     "player_id": 8483457,
+     "team": null
+    },
+    {
+     "name": "Leo Carlsson",
+     "p_over": null,
+     "player_id": 8484153,
+     "team": null
+    },
+    {
+     "name": "Mikael Granlund",
+     "p_over": null,
+     "player_id": 8475798,
+     "team": null
+    },
+    {
+     "name": "Nick Suzuki",
+     "p_over": null,
+     "player_id": 8480018,
+     "team": null
+    },
+    {
+     "name": "Noah Dobson",
+     "p_over": null,
+     "player_id": 8480865,
+     "team": null
+    },
+    {
+     "name": "Stian Solberg",
+     "p_over": null,
+     "player_id": 8484859,
+     "team": null
+    },
+    {
+     "name": "Troy Terry",
+     "p_over": null,
+     "player_id": 8478873,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020501,
+   "matchup": "VGK @ OTT",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Claude Giroux",
+     "p_over": null,
+     "player_id": 8473512,
+     "team": null
+    },
+    {
+     "name": "Drake Batherson",
+     "p_over": null,
+     "player_id": 8480208,
+     "team": null
+    },
+    {
+     "name": "Dylan Cozens",
+     "p_over": null,
+     "player_id": 8481528,
+     "team": null
+    },
+    {
+     "name": "Fabian Zetterlund",
+     "p_over": null,
+     "player_id": 8480188,
+     "team": null
+    },
+    {
+     "name": "Jack Eichel",
+     "p_over": null,
+     "player_id": 8478403,
+     "team": null
+    },
+    {
+     "name": "Jake Sanderson",
+     "p_over": null,
+     "player_id": 8482105,
+     "team": null
+    },
+    {
+     "name": "Mark Stone",
+     "p_over": null,
+     "player_id": 8475913,
+     "team": null
+    },
+    {
+     "name": "Mitch Marner",
+     "p_over": null,
+     "player_id": 8478483,
+     "team": null
+    },
+    {
+     "name": "Ridly Greig",
+     "p_over": null,
+     "player_id": 8482092,
+     "team": null
+    },
+    {
+     "name": "Shane Pinto",
+     "p_over": null,
+     "player_id": 8481596,
+     "team": null
+    },
+    {
+     "name": "Thomas Chabot",
+     "p_over": null,
+     "player_id": 8478469,
+     "team": null
+    },
+    {
+     "name": "Tim St\u00fctzle",
+     "p_over": null,
+     "player_id": 8482116,
+     "team": null
+    },
+    {
+     "name": "Tomas Hertl",
+     "p_over": null,
+     "player_id": 8476881,
+     "team": null
+    },
+    {
+     "name": "Trevor Connelly",
+     "p_over": null,
+     "player_id": 8484803,
+     "team": null
+    },
+    {
+     "name": "Victor Olofsson",
+     "p_over": null,
+     "player_id": 8478109,
+     "team": null
+    },
+    {
+     "name": "William Karlsson",
+     "p_over": null,
+     "player_id": 8476448,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020502,
+   "matchup": "BOS @ TBL",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Brayden Point",
+     "p_over": null,
+     "player_id": 8478010,
+     "team": null
+    },
+    {
+     "name": "Charle-Edouard D'Astous",
+     "p_over": null,
+     "player_id": 8480426,
+     "team": null
+    },
+    {
+     "name": "Charlie McAvoy",
+     "p_over": null,
+     "player_id": 8479325,
+     "team": null
+    },
+    {
+     "name": "Fraser Minten",
+     "p_over": null,
+     "player_id": 8483489,
+     "team": null
+    },
+    {
+     "name": "Gage Goncalves",
+     "p_over": null,
+     "player_id": 8482201,
+     "team": null
+    },
+    {
+     "name": "JJ Peterka",
+     "p_over": null,
+     "player_id": 8482175,
+     "team": null
+    },
+    {
+     "name": "Jake Guentzel",
+     "p_over": null,
+     "player_id": 8477404,
+     "team": null
+    },
+    {
+     "name": "James Hagens",
+     "p_over": null,
+     "player_id": 8485395,
+     "team": null
+    },
+    {
+     "name": "John Carlson",
+     "p_over": null,
+     "player_id": 8474590,
+     "team": null
+    },
+    {
+     "name": "Morgan Geekie",
+     "p_over": null,
+     "player_id": 8479987,
+     "team": null
+    },
+    {
+     "name": "Pavel Zacha",
+     "p_over": null,
+     "player_id": 8478401,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020503,
+   "matchup": "PIT @ FLA",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Aleksander Barkov",
+     "p_over": null,
+     "player_id": 8477493,
+     "team": null
+    },
+    {
+     "name": "Anton Lundell",
+     "p_over": null,
+     "player_id": 8482113,
+     "team": null
+    },
+    {
+     "name": "Ben Kindel",
+     "p_over": null,
+     "player_id": 8485414,
+     "team": null
+    },
+    {
+     "name": "Brad Marchand",
+     "p_over": null,
+     "player_id": 8473419,
+     "team": null
+    },
+    {
+     "name": "Brady Tkachuk",
+     "p_over": null,
+     "player_id": 8480801,
+     "team": null
+    },
+    {
+     "name": "Bryan Rust",
+     "p_over": null,
+     "player_id": 8475810,
+     "team": null
+    },
+    {
+     "name": "Carter Verhaeghe",
+     "p_over": null,
+     "player_id": 8477409,
+     "team": null
+    },
+    {
+     "name": "Erik Karlsson",
+     "p_over": null,
+     "player_id": 8474578,
+     "team": null
+    },
+    {
+     "name": "Evgeni Malkin",
+     "p_over": null,
+     "player_id": 8471215,
+     "team": null
+    },
+    {
+     "name": "Gustav Forsling",
+     "p_over": null,
+     "player_id": 8478055,
+     "team": null
+    },
+    {
+     "name": "Kris Letang",
+     "p_over": null,
+     "player_id": 8471724,
+     "team": null
+    },
+    {
+     "name": "Matthew Tkachuk",
+     "p_over": null,
+     "player_id": 8479314,
+     "team": null
+    },
+    {
+     "name": "Rickard Rakell",
+     "p_over": null,
+     "player_id": 8476483,
+     "team": null
+    },
+    {
+     "name": "Sam Bennett",
+     "p_over": null,
+     "player_id": 8477935,
+     "team": null
+    },
+    {
+     "name": "Sam Reinhart",
+     "p_over": null,
+     "player_id": 8477933,
+     "team": null
+    },
+    {
+     "name": "Seth Jones",
+     "p_over": null,
+     "player_id": 8477495,
+     "team": null
+    },
+    {
+     "name": "Sidney Crosby",
+     "p_over": null,
+     "player_id": 8471675,
+     "team": null
+    },
+    {
+     "name": "Tommy Novak",
+     "p_over": null,
+     "player_id": 8478438,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020504,
+   "matchup": "CGY @ NYI",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Adam Klapka",
+     "p_over": null,
+     "player_id": 8483609,
+     "team": null
+    },
+    {
+     "name": "Bo Horvat",
+     "p_over": null,
+     "player_id": 8477500,
+     "team": null
+    },
+    {
+     "name": "Brayden Schenn",
+     "p_over": null,
+     "player_id": 8475170,
+     "team": null
+    },
+    {
+     "name": "Emil Heineman",
+     "p_over": null,
+     "player_id": 8482476,
+     "team": null
+    },
+    {
+     "name": "Joel Farabee",
+     "p_over": null,
+     "player_id": 8480797,
+     "team": null
+    },
+    {
+     "name": "Mathew Barzal",
+     "p_over": null,
+     "player_id": 8478445,
+     "team": null
+    },
+    {
+     "name": "Matias Maccelli",
+     "p_over": null,
+     "player_id": 8481711,
+     "team": null
+    },
+    {
+     "name": "Matt Coronato",
+     "p_over": null,
+     "player_id": 8482679,
+     "team": null
+    },
+    {
+     "name": "Matthew Schaefer",
+     "p_over": null,
+     "player_id": 8485366,
+     "team": null
+    },
+    {
+     "name": "Matvei Gridin",
+     "p_over": null,
+     "player_id": 8484860,
+     "team": null
+    },
+    {
+     "name": "Mikael Backlund",
+     "p_over": null,
+     "player_id": 8474150,
+     "team": null
+    },
+    {
+     "name": "Morgan Frost",
+     "p_over": null,
+     "player_id": 8480028,
+     "team": null
+    },
+    {
+     "name": "Ryan Strome",
+     "p_over": null,
+     "player_id": 8476458,
+     "team": null
+    },
+    {
+     "name": "Simon Holmstrom",
+     "p_over": null,
+     "player_id": 8481601,
+     "team": null
+    },
+    {
+     "name": "Simon Nemec",
+     "p_over": null,
+     "player_id": 8483495,
+     "team": null
+    },
+    {
+     "name": "Tony DeAngelo",
+     "p_over": null,
+     "player_id": 8477950,
+     "team": null
+    },
+    {
+     "name": "Victor Eklund",
+     "p_over": null,
+     "player_id": 8485388,
+     "team": null
+    },
+    {
+     "name": "Yegor Sharangovich",
+     "p_over": null,
+     "player_id": 8481068,
+     "team": null
+    },
+    {
+     "name": "Zayne Parekh",
+     "p_over": null,
+     "player_id": 8484768,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020505,
+   "matchup": "MIN @ CBJ",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Adam Fantilli",
+     "p_over": null,
+     "player_id": 8484166,
+     "team": null
+    },
+    {
+     "name": "Blake Coleman",
+     "p_over": null,
+     "player_id": 8476399,
+     "team": null
+    },
+    {
+     "name": "Bobby Brink",
+     "p_over": null,
+     "player_id": 8481553,
+     "team": null
+    },
+    {
+     "name": "Brock Faber",
+     "p_over": null,
+     "player_id": 8482122,
+     "team": null
+    },
+    {
+     "name": "Charlie Coyle",
+     "p_over": null,
+     "player_id": 8475745,
+     "team": null
+    },
+    {
+     "name": "Ivan Provorov",
+     "p_over": null,
+     "player_id": 8478500,
+     "team": null
+    },
+    {
+     "name": "Joel Eriksson Ek",
+     "p_over": null,
+     "player_id": 8478493,
+     "team": null
+    },
+    {
+     "name": "Kent Johnson",
+     "p_over": null,
+     "player_id": 8482660,
+     "team": null
+    },
+    {
+     "name": "Kirill Kaprizov",
+     "p_over": null,
+     "player_id": 8478864,
+     "team": null
+    },
+    {
+     "name": "Matt Boldy",
+     "p_over": null,
+     "player_id": 8481557,
+     "team": null
+    },
+    {
+     "name": "Matthew Knies",
+     "p_over": null,
+     "player_id": 8482720,
+     "team": null
+    },
+    {
+     "name": "Maxim Shabanov",
+     "p_over": null,
+     "player_id": 8485702,
+     "team": null
+    },
+    {
+     "name": "Quinn Hughes",
+     "p_over": null,
+     "player_id": 8480800,
+     "team": null
+    },
+    {
+     "name": "Ryan Hartman",
+     "p_over": null,
+     "player_id": 8477451,
+     "team": null
+    },
+    {
+     "name": "Valeri Nichushkin",
+     "p_over": null,
+     "player_id": 8477501,
+     "team": null
+    },
+    {
+     "name": "Zach Werenski",
+     "p_over": null,
+     "player_id": 8478460,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020506,
+   "matchup": "CHI @ WPG",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Anton Frondell",
+     "p_over": null,
+     "player_id": 8485391,
+     "team": null
+    },
+    {
+     "name": "Cole Perfetti",
+     "p_over": null,
+     "player_id": 8482149,
+     "team": null
+    },
+    {
+     "name": "Dawson Mercer",
+     "p_over": null,
+     "player_id": 8482110,
+     "team": null
+    },
+    {
+     "name": "Frank Nazar",
+     "p_over": null,
+     "player_id": 8483493,
+     "team": null
+    },
+    {
+     "name": "Gabriel Vilardi",
+     "p_over": null,
+     "player_id": 8480014,
+     "team": null
+    },
+    {
+     "name": "Josh Morrissey",
+     "p_over": null,
+     "player_id": 8477504,
+     "team": null
+    },
+    {
+     "name": "Kyle Connor",
+     "p_over": null,
+     "player_id": 8478398,
+     "team": null
+    },
+    {
+     "name": "Mark Scheifele",
+     "p_over": null,
+     "player_id": 8476460,
+     "team": null
+    },
+    {
+     "name": "Morgan Barron",
+     "p_over": null,
+     "player_id": 8480289,
+     "team": null
+    },
+    {
+     "name": "Neal Pionk",
+     "p_over": null,
+     "player_id": 8480145,
+     "team": null
+    },
+    {
+     "name": "Roman Kantserov",
+     "p_over": null,
+     "player_id": 8484390,
+     "team": null
+    },
+    {
+     "name": "Ryan Donato",
+     "p_over": null,
+     "player_id": 8477987,
+     "team": null
+    },
+    {
+     "name": "Sam Rinzel",
+     "p_over": null,
+     "player_id": 8483506,
+     "team": null
+    },
+    {
+     "name": "Tyler Bertuzzi",
+     "p_over": null,
+     "player_id": 8477479,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T00:00:00Z"
+  },
+  {
+   "game_id": 2026020507,
+   "matchup": "STL @ UTA",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Anders Lee",
+     "p_over": null,
+     "player_id": 8475314,
+     "team": null
+    },
+    {
+     "name": "Barrett Hayton",
+     "p_over": null,
+     "player_id": 8480849,
+     "team": null
+    },
+    {
+     "name": "Clayton Keller",
+     "p_over": null,
+     "player_id": 8479343,
+     "team": null
+    },
+    {
+     "name": "Dmitry Simashev",
+     "p_over": null,
+     "player_id": 8484386,
+     "team": null
+    },
+    {
+     "name": "Dylan Guenther",
+     "p_over": null,
+     "player_id": 8482699,
+     "team": null
+    },
+    {
+     "name": "Dylan Holloway",
+     "p_over": null,
+     "player_id": 8482077,
+     "team": null
+    },
+    {
+     "name": "Jake Neighbours",
+     "p_over": null,
+     "player_id": 8482089,
+     "team": null
+    },
+    {
+     "name": "Jimmy Snuggerud",
+     "p_over": null,
+     "player_id": 8483516,
+     "team": null
+    },
+    {
+     "name": "Lawson Crouse",
+     "p_over": null,
+     "player_id": 8478474,
+     "team": null
+    },
+    {
+     "name": "Logan Cooley",
+     "p_over": null,
+     "player_id": 8483431,
+     "team": null
+    },
+    {
+     "name": "MacKenzie Weegar",
+     "p_over": null,
+     "player_id": 8477346,
+     "team": null
+    },
+    {
+     "name": "Mason McTavish",
+     "p_over": null,
+     "player_id": 8482745,
+     "team": null
+    },
+    {
+     "name": "Nick Schmaltz",
+     "p_over": null,
+     "player_id": 8477951,
+     "team": null
+    },
+    {
+     "name": "Philip Broberg",
+     "p_over": null,
+     "player_id": 8481598,
+     "team": null
+    },
+    {
+     "name": "Robert Thomas",
+     "p_over": null,
+     "player_id": 8480023,
+     "team": null
+    },
+    {
+     "name": "Vincent Trocheck",
+     "p_over": null,
+     "player_id": 8476389,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T02:00:00Z"
+  },
+  {
+   "game_id": 2026020508,
+   "matchup": "NSH @ VAN",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Brock Boeser",
+     "p_over": null,
+     "player_id": 8478444,
+     "team": null
+    },
+    {
+     "name": "Filip Forsberg",
+     "p_over": null,
+     "player_id": 8476887,
+     "team": null
+    },
+    {
+     "name": "Filip Hronek",
+     "p_over": null,
+     "player_id": 8479425,
+     "team": null
+    },
+    {
+     "name": "Jonathan Lekkerim\u00e4ki",
+     "p_over": null,
+     "player_id": 8483476,
+     "team": null
+    },
+    {
+     "name": "Jonathan Marchessault",
+     "p_over": null,
+     "player_id": 8476539,
+     "team": null
+    },
+    {
+     "name": "Liam Ohgren",
+     "p_over": null,
+     "player_id": 8483499,
+     "team": null
+    },
+    {
+     "name": "Linus Karlsson",
+     "p_over": null,
+     "player_id": 8481024,
+     "team": null
+    },
+    {
+     "name": "Marco Rossi",
+     "p_over": null,
+     "player_id": 8482079,
+     "team": null
+    },
+    {
+     "name": "Nils Hoglander",
+     "p_over": null,
+     "player_id": 8481535,
+     "team": null
+    },
+    {
+     "name": "Roman Josi",
+     "p_over": null,
+     "player_id": 8474600,
+     "team": null
+    },
+    {
+     "name": "Ross Colton",
+     "p_over": null,
+     "player_id": 8479525,
+     "team": null
+    },
+    {
+     "name": "Ryan O'Reilly",
+     "p_over": null,
+     "player_id": 8475158,
+     "team": null
+    },
+    {
+     "name": "Steven Stamkos",
+     "p_over": null,
+     "player_id": 8474564,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T02:00:00Z"
+  },
+  {
+   "game_id": 2026020509,
+   "matchup": "WSH @ SEA",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Alex Ovechkin",
+     "p_over": null,
+     "player_id": 8471214,
+     "team": null
+    },
+    {
+     "name": "Alex Tuch",
+     "p_over": null,
+     "player_id": 8477949,
+     "team": null
+    },
+    {
+     "name": "Aliaksei Protas",
+     "p_over": null,
+     "player_id": 8481656,
+     "team": null
+    },
+    {
+     "name": "Bobby McMann",
+     "p_over": null,
+     "player_id": 8482259,
+     "team": null
+    },
+    {
+     "name": "Boone Jenner",
+     "p_over": null,
+     "player_id": 8476432,
+     "team": null
+    },
+    {
+     "name": "Brandon Montour",
+     "p_over": null,
+     "player_id": 8477986,
+     "team": null
+    },
+    {
+     "name": "Cole Hutson",
+     "p_over": null,
+     "player_id": 8484873,
+     "team": null
+    },
+    {
+     "name": "Dylan Strome",
+     "p_over": null,
+     "player_id": 8478440,
+     "team": null
+    },
+    {
+     "name": "Frederick Gaudreau",
+     "p_over": null,
+     "player_id": 8477919,
+     "team": null
+    },
+    {
+     "name": "Ilya Protas",
+     "p_over": null,
+     "player_id": 8484999,
+     "team": null
+    },
+    {
+     "name": "Jordan Eberle",
+     "p_over": null,
+     "player_id": 8474586,
+     "team": null
+    },
+    {
+     "name": "Kaapo Kakko",
+     "p_over": null,
+     "player_id": 8481554,
+     "team": null
+    },
+    {
+     "name": "Matty Beniers",
+     "p_over": null,
+     "player_id": 8482665,
+     "team": null
+    },
+    {
+     "name": "Pierre-Luc Dubois",
+     "p_over": null,
+     "player_id": 8479400,
+     "team": null
+    },
+    {
+     "name": "Ryan Leonard",
+     "p_over": null,
+     "player_id": 8484186,
+     "team": null
+    },
+    {
+     "name": "Tom Wilson",
+     "p_over": null,
+     "player_id": 8476880,
+     "team": null
+    },
+    {
+     "name": "Vince Dunn",
+     "p_over": null,
+     "player_id": 8478407,
+     "team": null
+    }
+   ],
+   "start": "2026-12-11T02:30:00Z"
+  }
+ ],
+ "lines": [
+  0.5,
+  1.5,
+  2.5,
+  3.5,
+  4.5
+ ],
+ "model": "toi_rate_cal_nb (v1)",
+ "pregame": {
+  "data_through": null,
+  "file": "data/live/pregame/2026-12-10.parquet",
+  "sha256": "a22e40558a5eb2373b75f7ffb3ee0f3d2b90842fd777ef1cb818fc45c34e8973"
+ }
+}
