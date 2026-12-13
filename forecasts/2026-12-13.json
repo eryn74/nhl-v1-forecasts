@@ -1,0 +1,331 @@
+{
+ "created_at": "2026-12-13T19:06:03Z",
+ "date": "2026-12-13",
+ "games": [
+  {
+   "game_id": 2026020528,
+   "matchup": "CBJ @ NYR",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Adam Fantilli",
+     "p_over": null,
+     "player_id": 8484166,
+     "team": null
+    },
+    {
+     "name": "Adam Fox",
+     "p_over": null,
+     "player_id": 8479323,
+     "team": null
+    },
+    {
+     "name": "Alexis Lafreni\u00e8re",
+     "p_over": null,
+     "player_id": 8482109,
+     "team": null
+    },
+    {
+     "name": "Charlie Coyle",
+     "p_over": null,
+     "player_id": 8475745,
+     "team": null
+    },
+    {
+     "name": "Cole Sillinger",
+     "p_over": null,
+     "player_id": 8482705,
+     "team": null
+    },
+    {
+     "name": "Ivan Provorov",
+     "p_over": null,
+     "player_id": 8478500,
+     "team": null
+    },
+    {
+     "name": "J.T. Miller",
+     "p_over": null,
+     "player_id": 8476468,
+     "team": null
+    },
+    {
+     "name": "Kent Johnson",
+     "p_over": null,
+     "player_id": 8482660,
+     "team": null
+    },
+    {
+     "name": "Matthew Knies",
+     "p_over": null,
+     "player_id": 8482720,
+     "team": null
+    },
+    {
+     "name": "Mika Zibanejad",
+     "p_over": null,
+     "player_id": 8476459,
+     "team": null
+    },
+    {
+     "name": "Tye Kartye",
+     "p_over": null,
+     "player_id": 8481789,
+     "team": null
+    },
+    {
+     "name": "Valeri Nichushkin",
+     "p_over": null,
+     "player_id": 8477501,
+     "team": null
+    },
+    {
+     "name": "Vladimir Tarasenko",
+     "p_over": null,
+     "player_id": 8475765,
+     "team": null
+    },
+    {
+     "name": "Vladislav Gavrikov",
+     "p_over": null,
+     "player_id": 8478882,
+     "team": null
+    },
+    {
+     "name": "Will Cuylle",
+     "p_over": null,
+     "player_id": 8482157,
+     "team": null
+    },
+    {
+     "name": "Zach Werenski",
+     "p_over": null,
+     "player_id": 8478460,
+     "team": null
+    }
+   ],
+   "start": "2026-12-13T23:00:00Z"
+  },
+  {
+   "game_id": 2026020529,
+   "matchup": "ANA @ TOR",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Alex Killorn",
+     "p_over": null,
+     "player_id": 8473986,
+     "team": null
+    },
+    {
+     "name": "Auston Matthews",
+     "p_over": null,
+     "player_id": 8479318,
+     "team": null
+    },
+    {
+     "name": "Beckett Sennecke",
+     "p_over": null,
+     "player_id": 8484762,
+     "team": null
+    },
+    {
+     "name": "Cutter Gauthier",
+     "p_over": null,
+     "player_id": 8483445,
+     "team": null
+    },
+    {
+     "name": "Darren Raddysh",
+     "p_over": null,
+     "player_id": 8478178,
+     "team": null
+    },
+    {
+     "name": "Easton Cowan",
+     "p_over": null,
+     "player_id": 8484158,
+     "team": null
+    },
+    {
+     "name": "Gavin McKenna",
+     "p_over": null,
+     "player_id": 8486067,
+     "team": null
+    },
+    {
+     "name": "Jack Roslovic",
+     "p_over": null,
+     "player_id": 8478458,
+     "team": null
+    },
+    {
+     "name": "Jackson LaCombe",
+     "p_over": null,
+     "player_id": 8481605,
+     "team": null
+    },
+    {
+     "name": "John Tavares",
+     "p_over": null,
+     "player_id": 8475166,
+     "team": null
+    },
+    {
+     "name": "Kirill Marchenko",
+     "p_over": null,
+     "player_id": 8480893,
+     "team": null
+    },
+    {
+     "name": "Leo Carlsson",
+     "p_over": null,
+     "player_id": 8484153,
+     "team": null
+    },
+    {
+     "name": "Mikael Granlund",
+     "p_over": null,
+     "player_id": 8475798,
+     "team": null
+    },
+    {
+     "name": "Ryan Poehling",
+     "p_over": null,
+     "player_id": 8480068,
+     "team": null
+    },
+    {
+     "name": "Stian Solberg",
+     "p_over": null,
+     "player_id": 8484859,
+     "team": null
+    },
+    {
+     "name": "Tristan Luneau",
+     "p_over": null,
+     "player_id": 8483482,
+     "team": null
+    },
+    {
+     "name": "William Nylander",
+     "p_over": null,
+     "player_id": 8477939,
+     "team": null
+    }
+   ],
+   "start": "2026-12-14T00:00:00Z"
+  },
+  {
+   "game_id": 2026020530,
+   "matchup": "TBL @ STL",
+   "n_unmatched_names": 0,
+   "players": [
+    {
+     "name": "Brayden Point",
+     "p_over": null,
+     "player_id": 8478010,
+     "team": null
+    },
+    {
+     "name": "Charle-Edouard D'Astous",
+     "p_over": null,
+     "player_id": 8480426,
+     "team": null
+    },
+    {
+     "name": "Connor McMichael",
+     "p_over": null,
+     "player_id": 8481580,
+     "team": null
+    },
+    {
+     "name": "Dylan Holloway",
+     "p_over": null,
+     "player_id": 8482077,
+     "team": null
+    },
+    {
+     "name": "Gage Goncalves",
+     "p_over": null,
+     "player_id": 8482201,
+     "team": null
+    },
+    {
+     "name": "Ilya Mikheyev",
+     "p_over": null,
+     "player_id": 8481624,
+     "team": null
+    },
+    {
+     "name": "Jake Guentzel",
+     "p_over": null,
+     "player_id": 8477404,
+     "team": null
+    },
+    {
+     "name": "Jake Neighbours",
+     "p_over": null,
+     "player_id": 8482089,
+     "team": null
+    },
+    {
+     "name": "Jeffrey Viel",
+     "p_over": null,
+     "player_id": 8479705,
+     "team": null
+    },
+    {
+     "name": "Jimmy Snuggerud",
+     "p_over": null,
+     "player_id": 8483516,
+     "team": null
+    },
+    {
+     "name": "John Carlson",
+     "p_over": null,
+     "player_id": 8474590,
+     "team": null
+    },
+    {
+     "name": "Mason McTavish",
+     "p_over": null,
+     "player_id": 8482745,
+     "team": null
+    },
+    {
+     "name": "Philip Broberg",
+     "p_over": null,
+     "player_id": 8481598,
+     "team": null
+    },
+    {
+     "name": "Victor Hedman",
+     "p_over": null,
+     "player_id": 8475167,
+     "team": null
+    },
+    {
+     "name": "Zemgus Girgensons",
+     "p_over": null,
+     "player_id": 8476878,
+     "team": null
+    }
+   ],
+   "start": "2026-12-14T01:00:00Z"
+  }
+ ],
+ "lines": [
+  0.5,
+  1.5,
+  2.5,
+  3.5,
+  4.5
+ ],
+ "model": "toi_rate_cal_nb (v1)",
+ "pregame": {
+  "data_through": null,
+  "file": "data/live/pregame/2026-12-13.parquet",
+  "sha256": "a22e40558a5eb2373b75f7ffb3ee0f3d2b90842fd777ef1cb818fc45c34e8973"
+ }
+}
